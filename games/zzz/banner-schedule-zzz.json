@@ -1898,8 +1898,8 @@
   {
     "type": "character",
     "version": "3.4~3.5",
-    "start": "2027-01-01 19:00:00",
-    "end": "2027-01-21 21:59:59",
+    "start": "2027-01-01 10:00:00",
+    "end": "2027-01-21 18:59:59",
     "name": "",
     "featured": [
       ""
@@ -1922,8 +1922,8 @@
   {
     "type": "weapon",
     "version": "3.4~3.5",
-    "start": "2027-01-01 19:00:00",
-    "end": "2027-01-21 21:59:59",
+    "start": "2027-01-01 10:00:00",
+    "end": "2027-01-21 18:59:59",
     "name": "A Thousand Silken Threads",
     "featured": [
       "A Thousand Silken Threads"
