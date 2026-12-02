@@ -1876,9 +1876,9 @@
     "version": "3.4",
     "start": "2026-12-02 10:00:00",
     "end": "2027-01-12 18:59:59",
-    "name": "",
+    "name": "Scorching Breath",
     "featured": [
-      ""
+      "Scorching Breath"
     ],
     "featuredId": 14160,
     "phase": 1
@@ -1888,11 +1888,59 @@
     "version": "3.4",
     "start": "2026-12-02 10:00:00",
     "end": "2027-01-12 18:59:59",
+    "name": "Grand Nocturne",
+    "featured": [
+      "Grand Nocturne"
+    ],
+    "featuredId": 14166,
+    "phase": 1
+  },
+  {
+    "type": "character",
+    "version": "3.4~3.5",
+    "start": "2027-01-01 19:00:00",
+    "end": "2027-01-21 21:59:59",
     "name": "",
     "featured": [
       ""
     ],
-    "featuredId": 14166,
+    "featuredId": 1651,
     "phase": 1
+  },
+  {
+    "type": "character",
+    "version": "3.4",
+    "start": "2027-01-01 19:00:00",
+    "end": "2027-01-12 21:59:59",
+    "name": "Alice",
+    "featured": [
+      "Alice"
+    ],
+    "featuredId": 1401,
+    "phase": 2
+  },
+  {
+    "type": "weapon",
+    "version": "3.4~3.5",
+    "start": "2027-01-01 19:00:00",
+    "end": "2027-01-21 21:59:59",
+    "name": "A Thousand Silken Threads",
+    "featured": [
+      "A Thousand Silken Threads"
+    ],
+    "featuredId": 14165,
+    "phase": 1
+  },
+  {
+    "type": "weapon",
+    "version": "3.4",
+    "start": "2027-01-01 19:00:00",
+    "end": "2027-01-12 21:59:59",
+    "name": "Gift of Stardust",
+    "featured": [
+      "Gift of Stardust"
+    ],
+    "featuredId": 14140,
+    "phase": 2
   }
 ]
