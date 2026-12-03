@@ -2363,5 +2363,77 @@
     ],
     "featuredId": 21030076,
     "phase": 1
+  },
+  {
+    "type": "character",
+    "version": "3.8",
+    "start": "2026-12-03 10:00:00",
+    "end": "2026-12-21 11:59:00",
+    "name": "Yangyang: Xuanling",
+    "featured": [
+      "Yangyang: Xuanling"
+    ],
+    "featuredId": 1610,
+    "phase": 2
+  },
+  {
+    "type": "character",
+    "version": "3.8",
+    "start": "2026-12-03 10:00:00",
+    "end": "2026-12-21 11:59:00",
+    "name": "Suisui",
+    "featured": [
+      "Suisui"
+    ],
+    "featuredId": 1110,
+    "phase": 2
+  },
+  {
+    "type": "character",
+    "version": "3.8",
+    "start": "2026-12-03 10:00:00",
+    "end": "2026-12-21 11:59:00",
+    "name": "Hiyuki",
+    "featured": [
+      "Hiyuki"
+    ],
+    "featuredId": 1108,
+    "phase": 2
+  },
+  {
+    "type": "weapon",
+    "version": "3.8",
+    "start": "2026-12-03 10:00:00",
+    "end": "2026-12-21 11:59:00",
+    "name": "Azure Oath",
+    "featured": [
+      "Azure Oath"
+    ],
+    "featuredId": 21020096,
+    "phase": 2
+  },
+  {
+    "type": "weapon",
+    "version": "3.8",
+    "start": "2026-12-03 10:00:00",
+    "end": "2026-12-21 11:59:00",
+    "name": "Firstlight's Herald",
+    "featured": [
+      "Firstlight's Herald"
+    ],
+    "featuredId": 21050096,
+    "phase": 2
+  },
+  {
+    "type": "weapon",
+    "version": "3.8",
+    "start": "2026-12-03 10:00:00",
+    "end": "2026-12-21 10:59:00",
+    "name": "Frostburn",
+    "featured": [
+      "Frostburn"
+    ],
+    "featuredId": 21020086,
+    "phase": 2
   }
 ]
