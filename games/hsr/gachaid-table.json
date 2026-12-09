@@ -857,6 +857,24 @@
     "version": "4.7",
     "phase": 1
   },
+  "character:1308:4.7:2": {
+    "gachaId": 2146,
+    "bannerName": "Acheron",
+    "version": "4.7",
+    "phase": 2
+  },
+  "character:1213:4.7:2": {
+    "gachaId": 2147,
+    "bannerName": "Dan Heng • Imbibitor Lunae",
+    "version": "4.7",
+    "phase": 2
+  },
+  "character:1204:4.7:2": {
+    "gachaId": 2148,
+    "bannerName": "Jing Yuan",
+    "version": "4.7",
+    "phase": 2
+  },
   "weapon:23001:1.0:1": {
     "gachaId": 3003,
     "bannerName": "In the Night",
@@ -1714,5 +1732,23 @@
     "bannerName": "When She Decided to See",
     "version": "4.7",
     "phase": 1
+  },
+  "weapon:23024:4.7:2": {
+    "gachaId": 3146,
+    "bannerName": "Along the Passing Shore",
+    "version": "4.7",
+    "phase": 2
+  },
+  "weapon:23015:4.7:2": {
+    "gachaId": 3147,
+    "bannerName": "Brighter Than the Sun",
+    "version": "4.7",
+    "phase": 2
+  },
+  "weapon:23010:4.7:2": {
+    "gachaId": 3148,
+    "bannerName": "Before Dawn",
+    "version": "4.7",
+    "phase": 2
   }
 }
