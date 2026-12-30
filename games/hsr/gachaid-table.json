@@ -875,6 +875,24 @@
     "version": "4.7",
     "phase": 2
   },
+  "character:1514:4.8:1": {
+    "gachaId": 2149,
+    "bannerName": "Ellen",
+    "version": "4.8",
+    "phase": 1
+  },
+  "character:1515:4.8:1": {
+    "gachaId": 2150,
+    "bannerName": "Astra Yao",
+    "version": "4.8",
+    "phase": 1
+  },
+  "character:1512:4.8:1": {
+    "gachaId": 2151,
+    "bannerName": "Robin • Summeretto",
+    "version": "4.8",
+    "phase": 1
+  },
   "weapon:23001:1.0:1": {
     "gachaId": 3003,
     "bannerName": "In the Night",
@@ -1750,5 +1768,23 @@
     "bannerName": "Before Dawn",
     "version": "4.7",
     "phase": 2
+  },
+  "weapon:23066:4.8:1": {
+    "gachaId": 3149,
+    "bannerName": "No Shifts on Rainy Days",
+    "version": "4.8",
+    "phase": 1
+  },
+  "weapon:23067:4.8:1": {
+    "gachaId": 3150,
+    "bannerName": "Shine Bright Like Her",
+    "version": "4.8",
+    "phase": 1
+  },
+  "weapon:23063:4.8:1": {
+    "gachaId": 3151,
+    "bannerName": "Rise and Sing",
+    "version": "4.8",
+    "phase": 1
   }
 }

@@ -1383,6 +1383,30 @@
     "rateup": 1204,
     "rerun": true
   },
+  "2149": {
+    "id": 2149,
+    "type": "character",
+    "day": 739972,
+    "date": "2026-12-22",
+    "rateup": 1514,
+    "rerun": false
+  },
+  "2150": {
+    "id": 2150,
+    "type": "character",
+    "day": 739972,
+    "date": "2026-12-22",
+    "rateup": 1515,
+    "rerun": false
+  },
+  "2151": {
+    "id": 2151,
+    "type": "character",
+    "day": 739972,
+    "date": "2026-12-22",
+    "rateup": 1512,
+    "rerun": true
+  },
   "3003": {
     "id": 3003,
     "type": "weapon",
@@ -2765,6 +2789,30 @@
     "day": 739952,
     "date": "2026-12-02",
     "rateup": 23010,
+    "rerun": true
+  },
+  "3149": {
+    "id": 3149,
+    "type": "weapon",
+    "day": 739972,
+    "date": "2026-12-22",
+    "rateup": 23066,
+    "rerun": false
+  },
+  "3150": {
+    "id": 3150,
+    "type": "weapon",
+    "day": 739972,
+    "date": "2026-12-22",
+    "rateup": 23067,
+    "rerun": false
+  },
+  "3151": {
+    "id": 3151,
+    "type": "weapon",
+    "day": 739972,
+    "date": "2026-12-22",
+    "rateup": 23063,
     "rerun": true
   }
 }
