@@ -1946,7 +1946,7 @@
   {
     "type": "character",
     "version": "3.5",
-    "start": "2027-01-13 09:00:00",
+    "start": "2027-01-13 10:00:00",
     "end": "2027-02-03 18:59:59",
     "name": "Cecilia",
     "featured": [
@@ -1958,7 +1958,7 @@
   {
     "type": "character",
     "version": "3.5",
-    "start": "2027-01-13 09:00:00",
+    "start": "2027-01-13 10:00:00",
     "end": "2027-02-03 18:59:59",
     "name": "Vivian",
     "featured": [
@@ -1970,7 +1970,7 @@
   {
     "type": "weapon",
     "version": "3.5",
-    "start": "2027-01-13 09:00:00",
+    "start": "2027-01-13 10:00:00",
     "end": "2027-02-03 18:59:59",
     "name": "",
     "featured": [
@@ -1982,7 +1982,7 @@
   {
     "type": "weapon",
     "version": "3.5",
-    "start": "2027-01-13 09:00:00",
+    "start": "2027-01-13 10:00:00",
     "end": "2027-02-03 18:59:59",
     "name": "Silver Spiked Feathers",
     "featured": [
