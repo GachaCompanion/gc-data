@@ -1942,5 +1942,53 @@
     ],
     "featuredId": 14140,
     "phase": 2
+  },
+  {
+    "type": "character",
+    "version": "3.5",
+    "start": "2027-01-13 09:00:00",
+    "end": "2027-02-03 18:59:59",
+    "name": "Cecilia",
+    "featured": [
+      "Cecilia"
+    ],
+    "featuredId": 1671,
+    "phase": 1
+  },
+  {
+    "type": "character",
+    "version": "3.5",
+    "start": "2027-01-13 09:00:00",
+    "end": "2027-02-03 18:59:59",
+    "name": "Vivian",
+    "featured": [
+      "Vivian"
+    ],
+    "featuredId": 1331,
+    "phase": 1
+  },
+  {
+    "type": "weapon",
+    "version": "3.5",
+    "start": "2027-01-13 09:00:00",
+    "end": "2027-02-03 18:59:59",
+    "name": "",
+    "featured": [
+      ""
+    ],
+    "featuredId": 14167,
+    "phase": 1
+  },
+  {
+    "type": "weapon",
+    "version": "3.5",
+    "start": "2027-01-13 09:00:00",
+    "end": "2027-02-03 18:59:59",
+    "name": "Silver Spiked Feathers",
+    "featured": [
+      "Silver Spiked Feathers"
+    ],
+    "featuredId": 14133,
+    "phase": 1
   }
 ]
